@@ -1,0 +1,175 @@
+{
+  "shop": {
+    "name": "砂町銘茶 秋山園",
+    "subtitle": "茶匠九十年",
+    "founded": "昭和4年（1929年）",
+    "established": 1929,
+    "generations": 3,
+    "address": {
+      "zip": "136-0074",
+      "full": "東京都江東区東砂6-19-5",
+      "coordinates": {
+        "lat": 35.6745868,
+        "lng": 139.8407346
+      }
+    },
+    "contact": {
+      "phone": "（要ヒアリング）",
+      "email": "staff@ochatomo.co.jp",
+      "businessHours": {
+        "weekday": "（要ヒアリング）",
+        "saturday": "（要ヒアリング）",
+        "sunday": "定休（毎月10日が日曜の場合は営業）"
+      },
+      "closedDays": "日曜（毎月10日が日曜の場合は営業）"
+    },
+    "social": {
+      "instagram": "https://www.instagram.com/ochaemon1188/",
+      "line": "（要ヒアリング）",
+      "youtube": "（要ヒアリング）",
+      "twitter": "（要ヒアリング）"
+    },
+    "onlineStore": "https://ochatomo.thebase.in/",
+    "affiliations": [
+      {
+        "name": "東京都茶協同組合",
+        "url": "http://www.tokyo-cha.or.jp"
+      },
+      {
+        "name": "日本茶インストラクター協会",
+        "url": "http://www.nihoncha-inst.com"
+      },
+      {
+        "name": "淹れよう日本茶プロジェクト協賛",
+        "url": "http://www.welcomecha.jp"
+      }
+    ]
+  },
+  "brandColors": {
+    "primary": "#2d4a3e",
+    "accent": "#a0764e",
+    "base": "#f8f5ec",
+    "emphasis": "#1a1a1a",
+    "sub": "#c8b896"
+  },
+  "fonts": {
+    "heading": "'Noto Serif JP', serif",
+    "body": "'Noto Sans JP', sans-serif"
+  },
+  "hero": {
+    "mainCopy": "砂町に九十年、火入れの香りを受け継ぐ",
+    "subCopy": "茶匠秋山園・三代の合組",
+    "backgroundImage": "assets/images/hero-storefront.jpg",
+    "ctaPrimary": {
+      "label": "オンラインで購入",
+      "url": "https://ochatomo.thebase.in/"
+    },
+    "ctaSecondary": {
+      "label": "店舗を訪れる",
+      "url": "#access"
+    }
+  },
+  "story": {
+    "heading": "三代続く、砂町の茶舗",
+    "body": "昭和4年（1929年）の創業以来、三代に亘り茶業を営んでまいりました。闘茶会で優勝した茶匠が品定めし、当店のトレードマークである「火入れ強く火香漂う」お茶を柱に、伸びた品ある綺麗な茶葉など、七種類の茶葉を使い、手間暇を費やし丁寧に合組しています。お茶の醍醐味である「香甘苦渋（こうかんくじゅう）」の調った、風味豊かで飽きのこない、心が「ホッ」とする旨いお茶に仕上げています。"
+  },
+  "strengths": [
+    {
+      "title": "茶匠九十年・三代続く伝統",
+      "description": "昭和4年創業から三代続く老舗"
+    },
+    {
+      "title": "闘茶会優勝の茶匠による合組",
+      "description": "自家ブレンドで深い味わいを引き出す"
+    },
+    {
+      "title": "火入れ強く火香漂う",
+      "description": "伝統の製法で香り高いお茶"
+    },
+    {
+      "title": "茶師十段位・前田文男氏の合組限定茶",
+      "description": "NHKプロフェッショナル出演者の特別なお茶"
+    },
+    {
+      "title": "2013年グッドデザイン賞",
+      "description": "ワインボトル型水出し茶ボトル"
+    },
+    {
+      "title": "毎月10日のバカ値特売",
+      "description": "砂町の地域名物として愛されるセール"
+    }
+  ],
+  "featuredProducts": [
+    {
+      "name": "前田文男 合組限定茶",
+      "description": "茶師十段位・前田文男氏（NHKプロフェッショナル出演）が合組した特別なお茶。秋山園用にベストの仕上げ。",
+      "image": "assets/images/product-maeda.jpg",
+      "url": "https://ochatomo.thebase.in/items/14756943"
+    },
+    {
+      "name": "ワインボトル型水出し茶ボトル",
+      "description": "2013年グッドデザイン賞受賞。一流ホテルでもおもてなしに使われる逸品。",
+      "image": "assets/images/product-bottle.jpg",
+      "url": "https://ochatomo.thebase.in/items/32157145"
+    },
+    {
+      "name": "京都宇治抹茶",
+      "description": "本場京都宇治の本格抹茶。シャカシャカと点てる本格派。",
+      "image": "assets/images/product-matcha.jpg",
+      "url": "https://ochatomo.thebase.in/items/15302673"
+    },
+    {
+      "name": "三代銘茶「秋山」",
+      "description": "深蒸し煎茶 100g 2,160円（税込）。秋山園を代表する三代銘茶。",
+      "image": "assets/images/product-akiyama.jpg",
+      "url": "https://ochatomo.thebase.in/"
+    }
+  ],
+  "productLineup": [
+    {
+      "category": "煎茶（深蒸し・強火香）",
+      "priceRange": "540〜2,160円",
+      "url": "https://ochatomo.thebase.in/"
+    },
+    {
+      "category": "抹茶（京都宇治）",
+      "priceRange": "—",
+      "url": "https://ochatomo.thebase.in/items/15302673"
+    },
+    {
+      "category": "本山茶",
+      "priceRange": "540〜1,080円",
+      "url": "https://ochatomo.thebase.in/"
+    },
+    {
+      "category": "和紅茶（京都和束産）",
+      "priceRange": "—",
+      "url": "https://ochatomo.thebase.in/items/14969554"
+    },
+    {
+      "category": "棒焙じ茶・玄米茶",
+      "priceRange": "—",
+      "url": "https://ochatomo.thebase.in/"
+    }
+  ],
+  "monthlySale": {
+    "title": "砂町名物・毎月10日のバカ値市",
+    "description": "毎月10日だけの特別価格セール。地域に長く愛されるお祭りのような一日。ネット予約もOK。",
+    "image": "assets/images/monthly-sale.jpg"
+  },
+  "ownerMessage": "（要ヒアリング: 30〜50字）",
+  "ownerPortrait": "assets/images/owner.jpg",
+  "access": {
+    "nearestStation": "（要ヒアリング）",
+    "walkingMinutes": "（要ヒアリング）",
+    "parking": "（要ヒアリング）",
+    "byBus": "（要ヒアリング）"
+  },
+  "seo": {
+    "title": "砂町銘茶 秋山園｜茶匠九十年の自家ブレンド｜江東区東砂のお茶専門店",
+    "description": "砂町に九十年、三代続く茶舗。茶匠の合組による深い味わいの日本茶を販売。茶師十段・前田文男氏の合組限定茶、京都宇治抹茶、グッドデザイン賞の水出し茶ボトルなど。江東区東砂のお茶専門店「秋山園」公式サイト。",
+    "keywords": "お茶,日本茶,煎茶,抹茶,合組,秋山園,江東区,東砂,砂町,茶匠,自家ブレンド,茶師十段,前田文男",
+    "ogImage": "assets/images/og-image.jpg",
+    "canonicalUrl": "https://akiyamaen.com/"
+  }
+}
